@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing · Kinetic</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><i></i>Kinetic</a>
+    <nav><a href="index.html">Studio</a><a href="schedule.html">Schedule</a><a href="pricing.html" aria-current="page">Pricing</a></nav>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <h1>Memberships</h1>
+    <p class="muted">No joining fee. Switch or cancel your plan any time from your account.</p>
+    <div class="toggle" id="toggle" role="group" aria-label="Billing period">
+      <button type="button" data-v="m" aria-pressed="true">Monthly</button>
+      <button type="button" data-v="a" aria-pressed="false">Annual · 2 months free</button>
+    </div>
+    <div class="plans" id="plans"></div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--grey)">
+  <div class="wrap">
+    <h2>Compare plans</h2>
+    <div class="cmp">
+      <table>
+        <thead><tr><th></th><th>Drop-in</th><th>Starter</th><th>Unlimited</th></tr></thead>
+        <tbody>
+          <tr><td>Classes</td><td>1</td><td>8 / month</td><td>Unlimited</td></tr>
+          <tr><td>Booking window</td><td>7 days</td><td>14 days</td><td>21 days</td></tr>
+          <tr><td>Guest passes</td><td>–</td><td>1 / month</td><td>2 / month</td></tr>
+          <tr><td>Progress check-in</td><td>–</td><td>–</td><td>Quarterly</td></tr>
+          <tr><td>Shop discount</td><td>–</td><td>–</td><td>10%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="trial">
+  <div class="wrap trial">
+    <div>
+      <h2>Try a class free</h2>
+      <p>New to Kinetic? Pick a class type and we'll send you a free pass. No card needed.</p>
+      <details><summary>What should I bring?</summary><p class="muted" style="margin:10px 0 0">Comfortable clothes, trainers and a water bottle. Towels, lockers and boxing gloves are provided.</p></details>
+      <details><summary>I've never lifted before. Is that okay?</summary><p class="muted" style="margin:10px 0 0">Yes. Coaches scale every movement, and most members started as beginners.</p></details>
+      <details><summary>Can I freeze my membership?</summary><p class="muted" style="margin:10px 0 0">Starter and Unlimited members can freeze for up to a month each year.</p></details>
+      <details><summary>Is there parking?</summary><p class="muted" style="margin:10px 0 0">There is free street parking on Foundry Street after 6 PM and a paid lot next door.</p></details>
+    </div>
+    <div>
+      <form id="trialForm" novalidate>
+        <label>First name<input id="tFirst" autocomplete="given-name" required></label>
+        <label>Last name<input id="tLast" autocomplete="family-name" required></label>
+        <label class="full">Email<input id="tEmail" type="email" autocomplete="email" required></label>
+        <label>Phone<input id="tPhone" type="tel" autocomplete="tel"></label>
+        <label>Class type<select id="tType"></select></label>
+        <p class="err full" id="tErr" role="alert"></p>
+        <button class="btn blue full" type="submit">Send my free pass</button>
+      </form>
+      <div id="tOk" hidden style="border:3px solid var(--ink);padding:24px">
+        <h3>Pass on its way</h3>
+        <p id="tOkText"></p>
+        <button class="btn" type="button" id="tAgain">Sign up someone else</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html"><i></i>Kinetic</a><p style="margin-top:12px">Open daily from 6 AM. 88 Foundry Street, (555) 014-3360.</p><p class="note">Kinetic Studio is a fictional gym created as a website portfolio demo. Coaches, classes and prices are samples.</p></div>
+    <div><h3>Train</h3><a href="schedule.html">Class schedule</a><a href="pricing.html">Memberships</a><a href="pricing.html#trial">Free class</a></div>
+    <div><h3>Studio</h3><a href="index.html">About</a><span>hello@kinetic.example</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
